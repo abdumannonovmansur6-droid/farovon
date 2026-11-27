@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#047857" />
+  <!-- Subtle inner architectural frame -->
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#10B981" stroke-opacity="0.35" stroke-width="4" />
+  <!-- Stylized Alif (vertical calligraphic stroke) -->
+  <path d="M332 128 L332 316 C332 328 322 338 310 338 C298 338 288 328 288 316 L288 144 C288 134 308 118 332 128 Z" fill="#FFFFFF" />
+  <!-- Fatha (vowel/intonation stroke above) -->
+  <path d="M164 146 L246 114 C256 110 266 116 268 126 C270 136 264 146 254 150 L172 182 C162 186 152 180 150 170 C148 160 154 150 164 146 Z" fill="#FDE68A" />
+  <!-- Stylized Ba (curved boat stroke) -->
+  <path d="M116 244 C116 232 126 222 138 222 C150 222 160 232 160 244 L160 278 C160 302 180 318 206 318 L244 318 C256 318 266 328 266 340 C266 352 256 362 244 362 L202 362 C152 362 116 326 116 278 Z" fill="#FFFFFF" />
+  <!-- Ba dot below -->
+  <circle cx="204" cy="404" r="24" fill="#FFFFFF" />
+</svg>
